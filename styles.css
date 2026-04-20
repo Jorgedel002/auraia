@@ -1,0 +1,40 @@
+.glow-effect {
+            box-shadow: 0 0 20px rgba(59, 43, 238, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #fff, #a5b4fc);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Animación Hero Section */
+        @keyframes heroFadeDown {
+            0% {
+                opacity: 0;
+                transform: translateY(-100px) scale(0.95);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .hero-animate {
+            animation: heroFadeDown 2s cubic-bezier(0.19, 1, 0.22, 1) 0.2s both;
+        }
+
+        /* Animación Marquee para Integraciones */
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }

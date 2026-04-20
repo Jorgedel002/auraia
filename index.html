@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AuraIA - Automatización con Inteligencia Artificial</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+   
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 selection:bg-primary/30">
+    <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <header class="fixed top-0 z-50 w-full border-b border-border-dark/50 bg-background-dark/80 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+                <!-- <div class="flex items-center gap-3">
+                    <div class="p-2 bg-primary rounded-lg flex items-center justify-center">
+                        <span class="material-symbols-outlined text-white text-2xl">auto_awesome</span>
+                    </div>
+                    <span class="text-xl font-black tracking-tighter text-white">AuraIA</span>
+                </div> -->
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="100" version="1.0" width="677.000000pt" height="369.000000pt" viewBox="0 0 677.000000 369.000000" preserveAspectRatio="xMidYMid meet">
+                        <defs>
+                            <linearGradient id="grad_logo" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4B00B0;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#2E008F;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#1A0066;stop-opacity:1" />
+                            </linearGradient>
+
+                            <linearGradient id="grad_text" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4B00B0;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#2E008F;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+
+                        <g transform="translate(0.000000,369.000000) scale(0.100000,-0.100000)" stroke="none">
+                            <path fill="url(#grad_logo)" d="M3559 2830 c-47 -10 -106 -27 -132 -38 -116 -51 -234 -157 -299 -268 -49 -83 -260 -515 -254 -521 2 -2 26 10 54 26 27 17 54 31 61 31 6 0 37 55 69 123 33 67 72 149 88 182 94 197 213 269 330 200 56 -33 87 -75 149 -202 20 -40 40 -73 45 -73 5 0 24 13 41 28 l32 29 -52 100 c-29 55 -71 119 -94 143 -42 43 -125 90 -160 90 -36 0 -5 19 76 46 66 22 100 27 173 27 81 0 97 -3 144 -29 71 -38 93 -79 87 -156 -4 -40 -15 -74 -38 -115 -41 -72 -154 -187 -239 -243 -124 -81 -199 -107 -417 -140 -286 -44 -463 -172 -463 -336 0 -108 101 -184 208 -155 72 19 114 67 188 213 35 70 64 130 64 134 0 7 -80 -6 -100 -16 -9 -5 -37 -51 -63 -104 -51 -102 -83 -136 -129 -136 -44 0 -66 16 -73 54 -13 64 57 145 168 195 69 32 102 40 298 76 167 30 303 87 425 176 75 55 191 186 220 249 14 30 31 66 38 79 6 13 11 54 11 90 0 54 -5 75 -27 113 -40 67 -96 107 -181 129 -88 23 -137 23 -248 -1z"/>
+                            <path fill="url(#grad_logo)" d="M3352 2403 c-11 -10 -32 -40 -45 -68 -64 -127 -99 -207 -94 -212 3 -3 27 -2 54 2 48 7 48 7 77 73 16 37 33 71 37 76 4 5 20 -17 35 -48 30 -60 39 -64 84 -41 l29 15 -16 37 c-68 165 -111 209 -161 166z"/>
+                            <path fill="url(#grad_logo)" d="M3785 2143 c-16 -15 -28 -34 -27 -42 2 -9 40 -87 83 -174 43 -87 79 -171 79 -185 0 -76 -74 -97 -135 -39 -30 27 -92 140 -148 267 -27 61 -29 62 -73 44 -21 -9 -40 -17 -42 -19 -2 -1 32 -74 75 -161 88 -178 133 -235 203 -254 68 -18 118 -5 167 46 44 45 63 107 48 155 -13 38 -187 389 -194 389 -3 0 -19 -13 -36 -27z"/>
+
+                            <path fill="url(#grad_text)" d="M2493 1318 c-5 -7 -22 -42 -37 -78 -16 -36 -39 -87 -51 -115 -55 -122 -105 -235 -105 -240 0 -3 13 -5 30 -5 26 0 33 7 57 58 l28 57 115 -2 115 -2 24 -49 c19 -40 29 -51 53 -54 16 -3 31 -2 33 2 2 4 -40 103 -94 221 -94 204 -100 214 -128 217 -16 2 -34 -3 -40 -10z m82 -160 c22 -51 42 -96 43 -100 2 -4 -37 -8 -87 -8 -96 0 -105 5 -77 45 7 11 17 31 21 45 13 43 45 110 53 110 4 0 26 -41 47 -92z"/>
+                            <path fill="url(#grad_text)" d="M3832 1108 l3 -223 48 -3 47 -3 0 225 0 226 -50 0 -50 0 2 -222z"/>
+                            <path fill="url(#grad_text)" d="M4155 1298 c-7 -18 -32 -73 -53 -123 -41 -92 -63 -142 -101 -229 -11 -27 -21 -52 -21 -57 0 -5 22 -9 49 -9 l48 0 21 50 21 50 103 0 104 0 21 -50 21 -50 51 0 c28 0 51 5 51 10 0 6 -17 47 -38 93 -22 45 -63 136 -93 202 -29 66 -57 126 -62 133 -5 7 -31 12 -58 12 -46 0 -50 -2 -64 -32z m106 -162 c16 -37 29 -70 29 -72 0 -2 -29 -4 -65 -4 -36 0 -65 2 -65 4 0 20 55 146 62 144 6 -2 23 -34 39 -72z"/>
+                            <path fill="url(#grad_text)" d="M2810 1100 c0 -137 9 -165 63 -199 47 -29 103 -27 150 4 l37 26 0 -26 c0 -23 4 -26 28 -23 l27 3 0 164 0 164 -27 3 -26 2 -4 -108 c-4 -138 -18 -163 -94 -168 -43 -2 -53 1 -74 23 -23 24 -25 35 -27 133 -1 59 -2 110 -3 115 0 4 -11 7 -25 7 l-25 0 0 -120z"/>
+                            <path fill="url(#grad_text)" d="M3226 1212 c-6 -11 -7 -293 0 -314 3 -11 15 -18 30 -18 23 0 24 3 25 63 1 119 13 177 40 198 13 10 36 19 52 19 24 0 27 4 27 31 0 30 -1 31 -32 25 -18 -3 -45 -15 -60 -26 l-28 -21 0 26 c0 20 -5 25 -24 25 -14 0 -27 -4 -30 -8z"/>
+                            <path fill="url(#grad_text)" d="M3507 1205 c-48 -17 -50 -19 -42 -44 7 -23 25 -27 41 -11 6 6 33 13 60 16 41 5 54 2 77 -16 15 -12 27 -31 27 -44 0 -22 -4 -24 -85 -28 -71 -4 -89 -8 -109 -27 -78 -73 -8 -180 108 -167 27 3 56 12 66 21 22 20 30 19 30 -6 0 -15 5 -20 23 -17 21 3 22 7 25 125 3 142 -8 176 -63 199 -43 17 -108 17 -158 -1z m163 -200 c0 -40 -42 -75 -89 -75 -53 0 -78 25 -71 70 3 24 21 30 93 30 65 0 67 -1 67 -25z"/>
+                        </g>
+                    </svg>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                        href="#soluciones">Soluciones</a>
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                        href="#procesos">Procesos</a>
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors"
+                        href="#beneficios">Beneficios</a>
+                    <a class="text-sm font-medium text-slate-400 hover:text-white transition-colors" href="#casos">Casos
+                        de Uso</a>
+                </nav>
+                <a href="https://wa.me/5491128779927"
+                    target="_blank"
+                    class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-lg text-sm font-bold transition-all glow-effect flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">chat</span>
+                    Consultoría Gratuita
+                </a>
+            </div>
+        </header>
+        <main class="flex-1 pt-20">
+            <!-- Hero Section -->
+            <section class="relative pt-20 pb-32 overflow-hidden">
+                <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[600px] bg-primary/20 blur-[120px] rounded-full -z-10">
+                </div>
+                <div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center">
+                    <div
+                        class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-8">
+                        <span class="material-symbols-outlined text-sm">bolt</span>
+                        El futuro de tu empresa hoy
+                    </div>
+                    <h1
+                        class="text-5xl md:text-7xl font-black leading-tight tracking-tight max-w-4xl mb-8 gradient-text">
+                        Escalá las ventas de tu empresa sin contratar más personal
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed">
+                        Liberá a tu equipo de tareas repetitivas y dejá que la IA atienda a tus clientes, califique leads y gestione datos 24/7. Automatizamos tus procesos con Inteligencia Artificial.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/5491128779927" target="_blank"
+                            class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl text-lg font-bold transition-all glow-effect flex items-center justify-center gap-3">
+                            Solicitar Auditoría Gratuita
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </a>
+                        <a href="#soluciones"
+                            class="bg-white/5 hover:bg-white/10 text-white border border-white/10 px-8 py-4 rounded-xl text-lg font-bold transition-all flex items-center justify-center gap-3">
+                            Ver soluciones
+                        </a>
+                    </div>
+                    <!-- Hero Visual -->
+                    <div
+                        class="mt-20 w-full max-w-5xl aspect-video rounded-2xl border border-white/10 bg-surface-dark overflow-hidden relative shadow-2xl">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent">
+                        </div>
+                        <div class="w-full h-full bg-cover bg-center opacity-60"
+                            data-alt="High tech dark dashboard with data visualization and AI metrics"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBFVIRTqmk1Gr7FWOHaC7bLVLrYmmd5x3MepTUByrP1NCHm0mhtGkxYnYoD5ET79PraxXvvwHNGnOU8xcomVdZ7XJurSgzerflWjZQUaDtwTUuFbYKS3cobhTIaftdSnBohVPiQmQ2nTsIoBGbZhf5BW98Y2f2iJ4iJdturtxxNVHSH0pjbXosilIq6AX9690RhWBSfqGNOAEiFFcIFeM-ryjNGfmthwUrVTCfMoyv3xHmvP2HZ1Qmk5qCQV7orn9fPI-6hntKkuDun');">
+                        </div>
+                        <div class="absolute bottom-10 left-10 right-10 flex justify-between items-end">
+                            <div class="flex flex-col gap-2">
+                                <div class="h-2 w-32 bg-primary rounded-full"></div>
+                                <div class="h-2 w-48 bg-white/20 rounded-full"></div>
+                            </div>
+                            <div class="size-20 border-t border-r border-primary rounded-tr-3xl"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Integrations Section -->
+            <section class="py-16 bg-surface-dark/50 border-y border-border-dark">
+                <div class="max-w-7xl mx-auto px-6">
+                    <p class="text-center text-slate-400 text-sm mb-8 font-medium">Nos integramos con las herramientas que tu equipo ya usa todos los días</p>
+                    <div class="relative overflow-hidden">
+                        <div class="flex gap-12 animate-marquee whitespace-nowrap">
+                            <!-- Primera iteración de logos -->
+                            <div class="flex items-center gap-12">
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">chat</span>
+                                    <span class="text-white font-bold">WhatsApp</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">photo_camera</span>
+                                    <span class="text-white font-bold">Instagram</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">mail</span>
+                                    <span class="text-white font-bold">Gmail</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">table_chart</span>
+                                    <span class="text-white font-bold">Google Sheets</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">hub</span>
+                                    <span class="text-white font-bold">HubSpot</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">bolt</span>
+                                    <span class="text-white font-bold">Zapier</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">settings_suggest</span>
+                                    <span class="text-white font-bold">Make</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">psychology</span>
+                                    <span class="text-white font-bold">OpenAI</span>
+                                </div>
+                            </div>
+                            <!-- Segunda iteración (duplicado para loop infinito) -->
+                            <div class="flex items-center gap-12">
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">chat</span>
+                                    <span class="text-white font-bold">WhatsApp</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">photo_camera</span>
+                                    <span class="text-white font-bold">Instagram</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">mail</span>
+                                    <span class="text-white font-bold">Gmail</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">table_chart</span>
+                                    <span class="text-white font-bold">Google Sheets</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">hub</span>
+                                    <span class="text-white font-bold">HubSpot</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">bolt</span>
+                                    <span class="text-white font-bold">Zapier</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">settings_suggest</span>
+                                    <span class="text-white font-bold">Make</span>
+                                </div>
+                                <div class="flex items-center gap-3 px-6 py-3 bg-white/5 rounded-xl border border-white/10">
+                                    <span class="material-symbols-outlined text-primary text-2xl">psychology</span>
+                                    <span class="text-white font-bold">OpenAI</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Problem Section -->
+            <section class="py-24 bg-surface-dark/30">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="mb-16">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">El costo de no automatizar</h2>
+                        <p class="text-slate-400 max-w-xl">Identificamos las fricciones que frenan el crecimiento de tu
+                            empresa y las eliminamos con tecnología.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div
+                            class="p-8 rounded-2xl border border-border-dark bg-surface-dark hover:border-primary/50 transition-colors group">
+                            <span
+                                class="material-symbols-outlined text-primary text-4xl mb-6 group-hover:scale-110 transition-transform">schedule</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Horas quemadas en tareas manuales</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Cientos de horas perdidas cada mes en
+                                entrada de datos y procesos repetitivos que agotan a tu staff.</p>
+                        </div>
+                        <div
+                            class="p-8 rounded-2xl border border-border-dark bg-surface-dark hover:border-primary/50 transition-colors group">
+                            <span
+                                class="material-symbols-outlined text-primary text-4xl mb-6 group-hover:scale-110 transition-transform">group_off</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Equipos Saturados</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Tu mejor talento está atrapado en tareas
+                                de bajo valor en lugar de enfocarse en la estrategia del negocio.</p>
+                        </div>
+                        <div
+                            class="p-8 rounded-2xl border border-border-dark bg-surface-dark hover:border-primary/50 transition-colors group">
+                            <span
+                                class="material-symbols-outlined text-primary text-4xl mb-6 group-hover:scale-110 transition-transform">trending_down</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Ventas Perdidas</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Leads que se enfrían por no responder en el acto. El 70% de las ventas son para quien responde primero.</p>
+                        </div>
+                        <div
+                            class="p-8 rounded-2xl border border-border-dark bg-surface-dark hover:border-primary/50 transition-colors group">
+                            <span
+                                class="material-symbols-outlined text-primary text-4xl mb-6 group-hover:scale-110 transition-transform">link_off</span>
+                            <h3 class="text-xl font-bold text-white mb-3">Silos de Datos</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Software que no se comunica entre sí,
+                                obligando a transferencias manuales de información propensas a errores.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Solution Section -->
+            <section class="py-24" id="soluciones">
+                <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-6">
+                            La Solución AuraIA</div>
+                        <h2 class="text-4xl md:text-5xl font-bold text-white mb-8 leading-tight">AuraIA automatiza
+                            procesos completos de punta a punta</h2>
+                        <p class="text-slate-400 text-lg mb-8 leading-relaxed">
+                            No solo instalamos software; diseñamos un ecosistema donde la IA trabaja para vos.
+                            Implementamos agentes autónomos que razonan, ejecutan y aprenden.
+                        </p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="text-slate-200">Integración nativa con tus herramientas actuales (CRM, ERP,
+                                    Slack).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="text-slate-200">Modelos de IA entrenados específicamente con tu data
+                                    corporativa.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="material-symbols-outlined text-primary">check_circle</span>
+                                <span class="text-slate-200">Soporte y optimización continua post-implementación.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-primary/10 blur-2xl rounded-3xl"></div>
+                        <div
+                            class="relative bg-surface-dark border border-border-dark p-2 rounded-3xl overflow-hidden shadow-2xl">
+                            <div class="aspect-square bg-cover bg-center rounded-2xl"
+                                data-alt="Futuristic glowing circuitry and networking nodes"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvJ2Ie9qgk4LPQvt-6bXCF8WjhFX3o6Lg9-l0R2Y790l71YbETl1b9e_7xS09BxdDBaaeDrXAoqYFlaK7BFnySxe0ZkU63PGWasZSPq7isihmHTEFTVm_zS8lQiVXNd6EEeoC8Q3eXNJ2LpIRXn53MckkTWtCIuHr00_MH07LeLkUhdp7B9h-FDlbeoyJ_eS0SiauAElaX50WeAxNg1R2DcbEcAnXF0_L19tHqyyMMB6lT0Awx5Ebuvvr19-6VrgfvN7Xhk3-X7aAN');">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- What we can automate -->
+            <section class="py-24 bg-surface-dark/20">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Qué podemos automatizar?</h2>
+                        <p class="text-slate-400 max-w-2xl mx-auto">Soluciones modulares diseñadas para escalar junto a
+                            tu empresa.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Card 1 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">forum</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">AI Chatbots</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Atención al cliente 24/7 con IA
+                                conversacional que resuelve dudas complejas y agenda citas.</p>
+                        </div>
+                        <!-- Card 2 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">hub</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">WhatsApp Automation</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Gestión masiva de mensajes con lógica
+                                condicional para calificar prospectos automáticamente.</p>
+                        </div>
+                        <!-- Card 3 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">mail</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">Email Inteligente</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Clasificación, respuesta automática y
+                                seguimiento de hilos de correo sin intervención humana.</p>
+                        </div>
+                        <!-- Card 4 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">sync_alt</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">Integración de CRM</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Sincronización bidireccional de leads
+                                entre plataformas para evitar la carga manual de datos.</p>
+                        </div>
+                        <!-- Card 5 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">settings_applications</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">Procesos Internos</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Automatización de reportes, facturación, y
+                                gestión de pedidos internos de forma autónoma.</p>
+                        </div>
+                        <!-- Card 6 -->
+                        <div
+                            class="bg-surface-dark/40 border border-border-dark p-8 rounded-2xl hover:bg-surface-dark transition-all">
+                            <div class="size-12 rounded-xl bg-primary/20 flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary">smart_toy</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-4">Agentes Custom</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Desarrollo de agentes de IA entrenados
+                                para tareas específicas y complejas de tu nicho.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- How it works -->
+            <section class="py-24" id="procesos">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="text-center mb-20">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">¿Cómo trabajamos?</h2>
+                        <p class="text-slate-400 max-w-2xl mx-auto">Un proceso claro y eficiente para llevar tu empresa
+                            al siguiente nivel.</p>
+                    </div>
+                    <div class="relative flex flex-col md:flex-row gap-12 justify-between items-start">
+                        <div class="hidden md:block absolute top-10 left-0 w-full h-0.5 bg-border-dark -z-10"></div>
+                        <div class="flex-1 text-center group">
+                            <div
+                                class="size-20 bg-background-dark border-4 border-primary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-black text-white glow-effect transition-transform group-hover:scale-110">
+                                1</div>
+                            <h4 class="text-xl font-bold text-white mb-3">Analizamos</h4>
+                            <p class="text-slate-400 text-sm">Entendemos tus procesos actuales y detectamos cuellos de
+                                botella.</p>
+                        </div>
+                        <div class="flex-1 text-center group">
+                            <div
+                                class="size-20 bg-background-dark border-4 border-primary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-black text-white glow-effect transition-transform group-hover:scale-110">
+                                2</div>
+                            <h4 class="text-xl font-bold text-white mb-3">Diseñamos</h4>
+                            <p class="text-slate-400 text-sm">Creamos el flujo de automatización y seleccionamos la IA
+                                adecuada.</p>
+                        </div>
+                        <div class="flex-1 text-center group">
+                            <div
+                                class="size-20 bg-background-dark border-4 border-primary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-black text-white glow-effect transition-transform group-hover:scale-110">
+                                3</div>
+                            <h4 class="text-xl font-bold text-white mb-3">Implementamos</h4>
+                            <p class="text-slate-400 text-sm">Configuramos e integramos las herramientas sin interrumpir
+                                tu operación.</p>
+                        </div>
+                        <div class="flex-1 text-center group">
+                            <div
+                                class="size-20 bg-background-dark border-4 border-primary rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-black text-white glow-effect transition-transform group-hover:scale-110">
+                                4</div>
+                            <h4 class="text-xl font-bold text-white mb-3">Escalamos</h4>
+                            <p class="text-slate-400 text-sm">Medimos resultados y optimizamos para maximizar el ROI.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Benefits -->
+            <section class="py-24 bg-primary/5" id="beneficios">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                        <div>
+                            <h2 class="text-4xl font-bold text-white mb-8">Beneficios Reales</h2>
+                            <div class="space-y-8">
+                                <div class="flex gap-5">
+                                    <div
+                                        class="shrink-0 size-12 rounded-xl bg-white/5 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">rocket_launch</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-bold text-white mb-1">Ahorro de Tiempo (-70%)</h4>
+                                        <p class="text-slate-400">Tu equipo recupera horas valiosas para enfocarse en
+                                            actividades creativas y estratégicas.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-5">
+                                    <div
+                                        class="shrink-0 size-12 rounded-xl bg-white/5 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">payments</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-bold text-white mb-1">Reducción de Costos</h4>
+                                        <p class="text-slate-400">Escalá tus operaciones sin necesidad de contratar más
+                                            personal para tareas administrativas.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-5">
+                                    <div
+                                        class="shrink-0 size-12 rounded-xl bg-white/5 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary">update</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-bold text-white mb-1">Disponibilidad Total</h4>
+                                        <p class="text-slate-400">Tu empresa responde a clientes y procesa información
+                                            las 24 horas, los 365 días del año.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div
+                                class="aspect-square bg-surface-dark border border-border-dark rounded-2xl flex flex-col items-center justify-center p-6 text-center">
+                                <span id="stat-1" class="text-4xl font-black text-primary mb-2" data-target="24">0</span><span class="text-4xl font-black text-primary mb-2">/7</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-widest">Respuesta Activa</span>
+                            </div>
+                            <div
+                                class="aspect-square bg-primary rounded-2xl flex flex-col items-center justify-center p-6 text-center shadow-xl">
+                                <span id="stat-2" class="text-4xl font-black text-white mb-2" data-target="99">0</span><span class="text-4xl font-black text-white mb-2">%</span>
+                                <span class="text-xs text-white/70 uppercase tracking-widest">Precisión IA</span>
+                            </div>
+                            <div
+                                class="aspect-square bg-surface-dark border border-border-dark rounded-2xl flex flex-col items-center justify-center p-6 text-center">
+                                <span id="stat-3" class="text-4xl font-black text-primary mb-2" data-target="5">0</span><span class="text-4xl font-black text-primary mb-2">x</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-widest">Productividad</span>
+                            </div>
+                            <div
+                                class="aspect-square bg-surface-dark border border-border-dark rounded-2xl flex flex-col items-center justify-center p-6 text-center">
+                                <span id="stat-4" class="text-4xl font-black text-primary mb-2" data-target="40" data-prefix="-">0</span><span class="text-4xl font-black text-primary mb-2">%</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-widest">Costos Op.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Testimonial / Case Study Section -->
+            <section class="py-24 bg-surface-dark/30">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-widest mb-6">
+                            Caso de Éxito
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Resultados Reales</h2>
+                    </div>
+                    <div class="bg-surface-dark border border-border-dark rounded-3xl p-8 md:p-12">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                            <div>
+                                <div class="flex items-center gap-4 mb-6">
+                                    <div class="size-16 rounded-full bg-primary/20 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary text-3xl">local_hospital</span>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-white">Optica La boutique del anteojo</h3>
+                                        <p class="text-slate-400 text-sm">Sector Salud</p>
+                                    </div>
+                                </div>
+                                <h4 class="text-xl font-bold text-white mb-4">Reducción del 60% en inasistencias con recordatorios automáticos por WhatsApp</h4>
+                                <p class="text-slate-400 leading-relaxed mb-6">
+                                    Implementamos un sistema de recordatorios automáticos por WhatsApp que envía confirmaciones 48 y 24 horas antes de cada turno. Los pacientes pueden confirmar o reprogramar con un simple mensaje.
+                                </p>
+                                <div class="flex items-start gap-3 mb-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <span class="text-slate-200">Integración directa con su sistema de gestión de turnos</span>
+                                </div>
+                                <div class="flex items-start gap-3 mb-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <span class="text-slate-200">Respuestas automáticas a consultas frecuentes</span>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <span class="text-slate-200">Implementación completa en menos de 2 semanas</span>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-6">
+                                <div class="bg-primary/10 border border-primary/20 rounded-2xl p-6 text-center">
+                                    <div class="text-5xl font-black text-primary mb-2">60%</div>
+                                    <div class="text-slate-300 text-sm font-medium">Menos inasistencias</div>
+                                </div>
+                                <div class="bg-primary/10 border border-primary/20 rounded-2xl p-6 text-center">
+                                    <div class="text-5xl font-black text-primary mb-2">95%</div>
+                                    <div class="text-slate-300 text-sm font-medium">Tasa de respuesta</div>
+                                </div>
+                                <div class="bg-primary/10 border border-primary/20 rounded-2xl p-6 text-center">
+                                    <div class="text-5xl font-black text-primary mb-2">20h</div>
+                                    <div class="text-slate-300 text-sm font-medium">Ahorradas/semana</div>
+                                </div>
+                                <div class="bg-primary/10 border border-primary/20 rounded-2xl p-6 text-center">
+                                    <div class="text-5xl font-black text-primary mb-2">$0</div>
+                                    <div class="text-slate-300 text-sm font-medium">Turnos perdidos</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-8 border-t border-border-dark">
+                            <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary text-3xl">format_quote</span>
+                                <div>
+                                    <p class="text-slate-300 text-lg italic mb-4">
+                                        "La automatización de WhatsApp transformó nuestra operación. Ya no perdemos tiempo llamando para confirmar turnos y nuestros clientes están más satisfechos."
+                                    </p>
+                                    <p class="text-slate-400 font-medium">— Dr. Jose Luis, Dueño de la óptica</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-24" id="casos">
+                <div class="max-w-7xl mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-white mb-12 text-center">Casos de Uso Comunes</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div
+                            class="flex flex-col md:flex-row bg-surface-dark border border-border-dark rounded-3xl overflow-hidden group">
+                            <div class="md:w-1/3 bg-primary/10 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary transition-transform duration-500 group-hover:scale-110" style="font-size: 120px;">support_agent</span>
+                            </div>
+                            <div class="p-8 md:w-2/3">
+                                <h4 class="text-xl font-bold text-white mb-3">Atención al Cliente</h4>
+                                <p class="text-slate-400 text-sm mb-4">Soporte automático de primer nivel que resuelve
+                                    el 80% de las consultas frecuentes sin intervención humana.</p>
+                                <div class="flex items-center gap-2 text-primary font-bold text-sm">
+                                    Resultado típico: +40% de tasa de respuesta
+                                </div>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col md:flex-row bg-surface-dark border border-border-dark rounded-3xl overflow-hidden group">
+                            <div class="md:w-1/3 bg-primary/10 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-primary transition-transform duration-500 group-hover:scale-110" style="font-size: 120px;">trending_up</span>
+                            </div>
+                            <div class="p-8 md:w-2/3">
+                                <h4 class="text-xl font-bold text-white mb-3">Seguimiento Comercial</h4>
+                                <p class="text-slate-400 text-sm mb-4">Calificación de leads en tiempo real y nutrición
+                                    de prospectos mediante flujos automáticos personalizados.</p>
+                                <div class="flex items-center gap-2 text-primary font-bold text-sm">
+                                    Ahorro: 15 horas semanales por vendedor
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- CTA Section -->
+            <section class="py-24">
+                <div class="max-w-7xl mx-auto px-6">
+                    <div class="relative bg-primary rounded-[3rem] p-12 md:p-20 overflow-hidden">
+                        <div
+                            class="absolute top-0 right-0 size-96 bg-white/10 blur-[100px] rounded-full translate-x-1/2 -translate-y-1/2">
+                        </div>
+                        <div class="relative z-10 max-w-3xl">
+                            <h2 class="text-4xl md:text-5xl font-black text-white mb-8 leading-tight">
+                                Descubrí qué procesos de tu empresa podés automatizar con IA
+                            </h2>
+                            <p class="text-white/80 text-lg mb-12 max-w-xl leading-relaxed">
+                                Agendá una consultoría gratuita de 15 minutos. Vamos a analizar tu negocio y darte un
+                                plan de acción concreto.
+                            </p>
+                            <a href="https://wa.me/5491128779927" target="_blank"
+                                class="bg-white text-primary hover:bg-slate-100 px-10 py-5 rounded-2xl text-xl font-bold transition-all shadow-2xl flex items-center justify-center gap-3">
+                                <span class="material-symbols-outlined font-black">chat</span>
+                                Escribinos por WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- FAQ -->
+            <section class="py-24">
+                <div class="max-w-3xl mx-auto px-6">
+                    <h2 class="text-3xl font-bold text-white mb-12 text-center">Preguntas Frecuentes</h2>
+                    <div class="space-y-4">
+                        <details class="group bg-surface-dark border border-border-dark rounded-2xl" open="">
+                            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                                <span class="font-bold text-white">¿Necesito conocimientos técnicos?</span>
+                                <span
+                                    class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-400 leading-relaxed">
+                                No. Nosotros nos encargamos de toda la configuración técnica, integraciones y
+                                mantenimiento. Tu equipo solo usará las herramientas amigables que diseñemos.
+                            </div>
+                        </details>
+                        <details class="group bg-surface-dark border border-border-dark rounded-2xl">
+                            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                                <span class="font-bold text-white">¿Cuánto tiempo tarda la implementación?</span>
+                                <span
+                                    class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-400 leading-relaxed">
+                                Depende de la complejidad, pero una automatización estándar de WhatsApp o Email suele
+                                estar lista en menos de 2 semanas.
+                            </div>
+                        </details>
+                        <details class="group bg-surface-dark border border-border-dark rounded-2xl">
+                            <summary class="flex items-center justify-between p-6 cursor-pointer list-none">
+                                <span class="font-bold text-white">¿La IA puede cometer errores?</span>
+                                <span
+                                    class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-400 leading-relaxed">
+                                Implementamos capas de seguridad y validación (Human-in-the-loop) para asegurar que la
+                                IA actúe bajo los parámetros de tu marca y con alta precisión.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+            <!-- About Us Section -->
+            <section class="py-24 bg-surface-dark/30">
+                <div class="max-w-5xl mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">El Equipo detrás de AuraIA</h2>
+                        <p class="text-slate-400 max-w-2xl mx-auto">Expertos en IA y automatización comprometidos con el éxito de tu empresa</p>
+                    </div>
+                    <div class="bg-surface-dark border border-border-dark rounded-3xl p-8 md:p-12">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-4">Nuestra Misión</h3>
+                                <p class="text-slate-300 leading-relaxed mb-6">
+                                    En AuraIA creemos que la inteligencia artificial debe ser accesible para todas las empresas, no solo para las grandes corporaciones. Nuestro equipo combina años de experiencia en desarrollo de software, ciencia de datos y consultoría empresarial para crear soluciones que realmente funcionan.
+                                </p>
+                                <p class="text-slate-300 leading-relaxed">
+                                    No vendemos tecnología por vender. Entendemos tu negocio, identificamos oportunidades reales de automatización y construimos sistemas que se integran perfectamente con tu operación actual.
+                                </p>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-white mb-4">Nuestra Experiencia</h3>
+                                <div class="space-y-4">
+                                    <div class="flex items-start gap-3">
+                                        <div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
+                                            <span class="material-symbols-outlined text-primary text-xl">code</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-white font-bold mb-1">Desarrollo Full-Stack</h4>
+                                            <p class="text-slate-400 text-sm">Arquitectura de sistemas escalables y robustos</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
+                                            <span class="material-symbols-outlined text-primary text-xl">psychology</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-white font-bold mb-1">Machine Learning & IA</h4>
+                                            <p class="text-slate-400 text-sm">Modelos de IA entrenados y optimizados</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center shrink-0">
+                                            <span class="material-symbols-outlined text-primary text-xl">business</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-white font-bold mb-1">Consultoría Empresarial</h4>
+                                            <p class="text-slate-400 text-sm">Análisis de procesos y optimización operativa</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--Comento esta seccion por ahora-->
+                        <!--<div class="pt-8 border-t border-border-dark">
+                            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                                <div class="flex items-center gap-4">
+                                    <div class="size-16 rounded-full bg-primary/20 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary text-3xl">groups</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-bold text-lg">+50 Empresas Transformadas</p>
+                                        <p class="text-slate-400 text-sm">Desde startups hasta empresas consolidadas</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <div class="size-16 rounded-full bg-primary/20 flex items-center justify-center">
+                                        <span class="material-symbols-outlined text-primary text-3xl">workspace_premium</span>
+                                    </div>
+                                    <div>
+                                        <p class="text-white font-bold text-lg">Certificados en IA</p>
+                                        <p class="text-slate-400 text-sm">OpenAI, Google Cloud, AWS</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>-->
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-surface-dark/50 border-t border-border-dark pt-20 pb-10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+                    <div class="col-span-1 md:col-span-2">
+                        <!-- <div class="flex items-center gap-3 mb-6">
+                            <div class="p-1.5 bg-primary rounded-lg">
+                                <span class="material-symbols-outlined text-white text-xl">auto_awesome</span>
+                            </div>
+                            <span class="text-xl font-black tracking-tighter text-white">AuraIA</span>
+                        </div> -->
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="200" height="150" version="1.0" width="677.000000pt" height="369.000000pt" viewBox="0 0 677.000000 369.000000" preserveAspectRatio="xMidYMid meet">
+                                <defs>
+                                    <linearGradient id="grad_logo" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4B00B0;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#2E008F;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#1A0066;stop-opacity:1" />
+                                    </linearGradient>
+
+                                    <linearGradient id="grad_text" x1="0%" y1="0%" x2="0%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4B00B0;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#2E008F;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+
+                                <g transform="translate(-410.00000,510.000000) scale(0.190000,-0.190000)" stroke="none">
+                                    <path fill="url(#grad_logo)" d="M3559 2830 c-47 -10 -106 -27 -132 -38 -116 -51 -234 -157 -299 -268 -49 -83 -260 -515 -254 -521 2 -2 26 10 54 26 27 17 54 31 61 31 6 0 37 55 69 123 33 67 72 149 88 182 94 197 213 269 330 200 56 -33 87 -75 149 -202 20 -40 40 -73 45 -73 5 0 24 13 41 28 l32 29 -52 100 c-29 55 -71 119 -94 143 -42 43 -125 90 -160 90 -36 0 -5 19 76 46 66 22 100 27 173 27 81 0 97 -3 144 -29 71 -38 93 -79 87 -156 -4 -40 -15 -74 -38 -115 -41 -72 -154 -187 -239 -243 -124 -81 -199 -107 -417 -140 -286 -44 -463 -172 -463 -336 0 -108 101 -184 208 -155 72 19 114 67 188 213 35 70 64 130 64 134 0 7 -80 -6 -100 -16 -9 -5 -37 -51 -63 -104 -51 -102 -83 -136 -129 -136 -44 0 -66 16 -73 54 -13 64 57 145 168 195 69 32 102 40 298 76 167 30 303 87 425 176 75 55 191 186 220 249 14 30 31 66 38 79 6 13 11 54 11 90 0 54 -5 75 -27 113 -40 67 -96 107 -181 129 -88 23 -137 23 -248 -1z"/>
+                                    <path fill="url(#grad_logo)" d="M3352 2403 c-11 -10 -32 -40 -45 -68 -64 -127 -99 -207 -94 -212 3 -3 27 -2 54 2 48 7 48 7 77 73 16 37 33 71 37 76 4 5 20 -17 35 -48 30 -60 39 -64 84 -41 l29 15 -16 37 c-68 165 -111 209 -161 166z"/>
+                                    <path fill="url(#grad_logo)" d="M3785 2143 c-16 -15 -28 -34 -27 -42 2 -9 40 -87 83 -174 43 -87 79 -171 79 -185 0 -76 -74 -97 -135 -39 -30 27 -92 140 -148 267 -27 61 -29 62 -73 44 -21 -9 -40 -17 -42 -19 -2 -1 32 -74 75 -161 88 -178 133 -235 203 -254 68 -18 118 -5 167 46 44 45 63 107 48 155 -13 38 -187 389 -194 389 -3 0 -19 -13 -36 -27z"/>
+
+                                    <path fill="url(#grad_text)" d="M2493 1318 c-5 -7 -22 -42 -37 -78 -16 -36 -39 -87 -51 -115 -55 -122 -105 -235 -105 -240 0 -3 13 -5 30 -5 26 0 33 7 57 58 l28 57 115 -2 115 -2 24 -49 c19 -40 29 -51 53 -54 16 -3 31 -2 33 2 2 4 -40 103 -94 221 -94 204 -100 214 -128 217 -16 2 -34 -3 -40 -10z m82 -160 c22 -51 42 -96 43 -100 2 -4 -37 -8 -87 -8 -96 0 -105 5 -77 45 7 11 17 31 21 45 13 43 45 110 53 110 4 0 26 -41 47 -92z"/>
+                                    <path fill="url(#grad_text)" d="M3832 1108 l3 -223 48 -3 47 -3 0 225 0 226 -50 0 -50 0 2 -222z"/>
+                                    <path fill="url(#grad_text)" d="M4155 1298 c-7 -18 -32 -73 -53 -123 -41 -92 -63 -142 -101 -229 -11 -27 -21 -52 -21 -57 0 -5 22 -9 49 -9 l48 0 21 50 21 50 103 0 104 0 21 -50 21 -50 51 0 c28 0 51 5 51 10 0 6 -17 47 -38 93 -22 45 -63 136 -93 202 -29 66 -57 126 -62 133 -5 7 -31 12 -58 12 -46 0 -50 -2 -64 -32z m106 -162 c16 -37 29 -70 29 -72 0 -2 -29 -4 -65 -4 -36 0 -65 2 -65 4 0 20 55 146 62 144 6 -2 23 -34 39 -72z"/>
+                                    <path fill="url(#grad_text)" d="M2810 1100 c0 -137 9 -165 63 -199 47 -29 103 -27 150 4 l37 26 0 -26 c0 -23 4 -26 28 -23 l27 3 0 164 0 164 -27 3 -26 2 -4 -108 c-4 -138 -18 -163 -94 -168 -43 -2 -53 1 -74 23 -23 24 -25 35 -27 133 -1 59 -2 110 -3 115 0 4 -11 7 -25 7 l-25 0 0 -120z"/>
+                                    <path fill="url(#grad_text)" d="M3226 1212 c-6 -11 -7 -293 0 -314 3 -11 15 -18 30 -18 23 0 24 3 25 63 1 119 13 177 40 198 13 10 36 19 52 19 24 0 27 4 27 31 0 30 -1 31 -32 25 -18 -3 -45 -15 -60 -26 l-28 -21 0 26 c0 20 -5 25 -24 25 -14 0 -27 -4 -30 -8z"/>
+                                    <path fill="url(#grad_text)" d="M3507 1205 c-48 -17 -50 -19 -42 -44 7 -23 25 -27 41 -11 6 6 33 13 60 16 41 5 54 2 77 -16 15 -12 27 -31 27 -44 0 -22 -4 -24 -85 -28 -71 -4 -89 -8 -109 -27 -78 -73 -8 -180 108 -167 27 3 56 12 66 21 22 20 30 19 30 -6 0 -15 5 -20 23 -17 21 3 22 7 25 125 3 142 -8 176 -63 199 -43 17 -108 17 -158 -1z m163 -200 c0 -40 -42 -75 -89 -75 -53 0 -78 25 -71 70 3 24 21 30 93 30 65 0 67 -1 67 -25z"/>
+                                </g>
+                            </svg>
+                        </div>
+                        <p class="text-slate-400 max-w-sm leading-relaxed mb-6">
+                            Transformando empresas a través de la inteligencia artificial aplicada. Eficiencia, escala y
+                            tecnología de vanguardia.
+                        </p>
+                        <div class="flex gap-4">
+                            <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-white text-lg">public</span>
+                            </a>
+                            <a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors"
+                                href="#">
+                                <span class="material-symbols-outlined text-white text-lg">alternate_email</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h5 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Navegación</h5>
+                        <ul class="space-y-4">
+                            <li><a class="text-slate-400 hover:text-white transition-colors text-sm" href="#">Inicio</a>
+                            </li>
+                            <li><a class="text-slate-400 hover:text-white transition-colors text-sm"
+                                    href="#soluciones">Soluciones</a></li>
+                            <li><a class="text-slate-400 hover:text-white transition-colors text-sm"
+                                    href="#beneficios">Beneficios</a></li>
+                            <li><a class="text-slate-400 hover:text-white transition-colors text-sm" href="#casos">Casos
+                                    de Uso</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="text-white font-bold mb-6 uppercase text-xs tracking-widest">Contacto</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-2 text-slate-400 text-sm">
+                                <span class="material-symbols-outlined text-primary text-sm">mail</span>
+                                auraiatech@gmail.com
+                            </li>
+                            <li class="flex items-center gap-2 text-slate-400 text-sm">
+                                <span class="material-symbols-outlined text-primary text-sm">call</span>
+                                +54 9 11 28779927
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div
+                    class="pt-8 border-t border-border-dark flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-slate-500 text-xs"> 2026 AuraIA Automation Studio. Todos los derechos reservados.
+                    </p>
+                    <div class="flex gap-8">
+                        <!-- <a class="text-slate-500 hover:text-white transition-colors text-xs" href="#">Privacidad</a>
+                        <a class="text-slate-500 hover:text-white transition-colors text-xs" href="#">Términos</a> -->
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+    <script src="/js/tailwind.config.js"></script>
+    <script src="/js/index.js"></script>
+</body>
+
+</html>
